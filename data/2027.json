@@ -1,0 +1,1 @@
+[{"id":1520074479,"name":"superslop/CVE-2026-162826","desc":"CVE-2026-162826 (CVSS 9.3, CWE-73) — BaaRai ARTEX 0.7.2 Shared-Browser Filename Argument Guard Bypass Leading to RCE","created":"2027-01-01T01:26:13Z","stars":0,"lang":"Shell","cves":["CVE-2026-162826"]}]
